@@ -6,7 +6,7 @@ This folder contains the MR-ARFI datasets used in the following paper:
 > *Magnetic Resonance in Medicine*, 2025.  
 > DOI: [10.1002/mrm.70066](https://doi.org/10.1002/mrm.70066)
 
-The processing script (`proc_spiral_arfi.py`) must be configured for each dataset individually.
+The processing script (`proc_spiral_arfi.py`) must be configured for each dataset individually. These data contain the complex MR data and the motion encoding gradient strength and duration.
 
 ## Datasets
 
@@ -23,4 +23,12 @@ The processing script (`proc_spiral_arfi.py`) must be configured for each datase
 | 10 | `Scan10_1slAlt.mat`  | 7          | 1 | Alternating |
 | 11 | `Scan11_1slSplit.mat` | 7         | 1 | Split       |
 
-Additional data is provided in `EPIARFIData.mat` (see description below).
+## EPI-ARFI Comparison Data
+
+The following files contain 3D displacement maps acquired using the EPI-based MR-ARFI method described in the paper, provided for comparison with the spiral method. These data are processed displacement maps.
+
+| File | Free-Field Pressure (MPa) |
+|------|--------------------------|
+| `EPIARFI_2MPaFF.nii` | 2 |
+| `EPIARFI_4MPaFF.nii` | 4 |
+| `EPIARFI_7MPaFF.nii` | 7 |
